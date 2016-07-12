@@ -1,5 +1,3 @@
-#Notes
-
 [Protocol for ADHO Special Interest Groups](http://adho.org/administration/steering/protocol-adho-special-interest-groups-sigs)
 
 ##Examples
