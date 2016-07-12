@@ -4,6 +4,6 @@
 
 ##Examples
 
-[Global Outlook SIG](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
-[GeoHumanities SIG](http://geohumanities.org/docs/GeoHumanitiesSIG_4Aug13.pdf)
+* [Global Outlook SIG](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
+* [GeoHumanities SIG](http://geohumanities.org/docs/GeoHumanitiesSIG_4Aug13.pdf)
 
