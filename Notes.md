@@ -1,3 +1,7 @@
+# You will find here the updates on the Digital Literary Studies ADHO SIG proposal.
+
+To participate, please join this GIT organization.
+
 [Protocol for ADHO Special Interest Groups](http://adho.org/administration/steering/protocol-adho-special-interest-groups-sigs)
 
 ##Examples
