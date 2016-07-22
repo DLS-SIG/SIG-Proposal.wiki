@@ -2,8 +2,6 @@
 
 To participate, please join this GIT organization. 
 
-Here you can find useful information.
-
 ##Useful links
 
 * [Here is the Web Site of the Digital Literary Stylistics Workshop held at DH2016, where the SIG proposal was launched](http://digitalliterarystylistic.github.io/)
