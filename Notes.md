@@ -4,9 +4,9 @@ To participate, please join this GIT organization.
 
 Here you can find useful information.
 
-[Protocol for ADHO Special Interest Groups](http://adho.org/administration/steering/protocol-adho-special-interest-groups-sigs)
+[Here is the protocol for ADHO Special Interest Groups](http://adho.org/administration/steering/protocol-adho-special-interest-groups-sigs)
 
-##Examples
+##Examples of other ADHO SIGs
 
 * [Global Outlook SIG](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
 * [GeoHumanities SIG](http://geohumanities.org/docs/GeoHumanitiesSIG_4Aug13.pdf)
