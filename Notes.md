@@ -1,4 +1,4 @@
-# You will find here the updates on the Digital Literary Studies ADHO SIG proposal.
+**You will find here the updates on the Digital Literary Studies ADHO SIG proposal.**
 
 To participate, please join this GIT organization.
 
