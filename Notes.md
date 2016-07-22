@@ -1,6 +1,6 @@
 **You will find here the updates on the Digital Literary Studies ADHO SIG proposal.**
 
-To participate, please join this GIT organization.
+To participate, please join this GIT organization. 
 
 Here you can find useful information.
 
