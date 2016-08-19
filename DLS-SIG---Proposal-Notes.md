@@ -2,7 +2,8 @@
 
 To participate please join this GIT organization [if in doubt please contact us](mailto:jon.reeve@gmail.com). 
 
-##Join writing our SIG proposal [here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Contributions). If you have questions please [contact our intermediary with ADHO Steering Committee](mailto:bherrma1@gwdg.de)
+##Join writing our SIG proposal [here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Contributions). 
+If you have questions please [contact our intermediary with ADHO Steering Committee](mailto:bherrma1@gwdg.de)
 
 ##Useful links
 
