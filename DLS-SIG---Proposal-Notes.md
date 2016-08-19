@@ -1,9 +1,9 @@
-**You will find here the updates on the Digital Literary Studies ADHO SIG proposal.**
+##You will find here the updates on the Digital Literary Studies ADHO SIG proposal.
 
-To participate please join this GIT organization [if in doubt please contact us](mailto:jon.reeve@gmail.com). 
-
-##Join writing our SIG proposal [here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Contributions). 
-If you have questions please [contact our intermediary with ADHO Steering Committee](mailto:bherrma1@gwdg.de)
+_Do wish to participate in the SIG?_ 
+- please join this GIT organization. If you need help with joining the GIT [please contact us](mailto:jon.reeve@gmail.com).
+- you can contribute to writing our SIG proposal [here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Contributions). We have set a deadline to 1 October 2016.
+- if you have any questions about the SIG proposal, please [contact our intermediary with ADHO Steering Committee](mailto:bherrma1@gwdg.de).
 
 ##Useful links
 
