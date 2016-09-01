@@ -7,7 +7,7 @@
 - possibly online/fast track
 - edited by workshop organizers (JBH/FF/MG)
 - to consider: impact factor?
-- @all _Please add suggestions where to publish here._
+- @all _Please add suggestions where to publish here (or write to [Berenike](mailto:bherrma1@gwdg.de))_
  - EADH Proceedings conference DH2014 were published in DSH: http://dsh.oxfordjournals.org/content/30/suppl_1 
  - our proceedings probably comparable to Anthology Computational Linguistics: http://www.aclweb.org/anthology/W/W16/#0200 
 
@@ -16,7 +16,7 @@
 - poss. theme „Theoretical Modeling of Digital Literary Stylistics“
 - more preparation time than Proceedings
 - to consider: impact factor
-- @all _Please add suggestions where to publish Special Issue here._
+- @all _Please add suggestions where to publish Special Issue here (or write to [Berenike](mailto:bherrma1@gwdg.de))__
  - see http://adho.org/publications  
  - Cultural Analytics
  - Digital Literary Studies
