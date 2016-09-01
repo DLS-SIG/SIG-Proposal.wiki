@@ -1,12 +1,30 @@
 Please enter here your contributions
 
+# Structure of proposal of [SIG Global Outlook :: Digital Humanities](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
+- Introduction
+- Show link to ADHO's goals (as explicitly as possible, e.g., Outreach and Advice, see below)
+- Structure
+- Resources
+- So far, the draft does not strictly follow this structure. It may very well be edited to do so!
+
 # Keywords
 Stylistics, digital literary studies, authorship attribution, corpus linguistics, methods, 
 epistemology, stylometry, commons, standards, digitization, communication, ...
 
 # Rationale
-We propose to the Alliance of Digital Humanities Organizations (ADHO) the erection up of a SIG "Digital Literary Stylistics". There is a wide interest on the topic within the DH community, as for example documented by the number of papers dealing with the topic at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academics _and _society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, which as a tendency has hindered seamless communication and successful collaboration.
-The SIG is aimed at bridging this gap, providing anyone interested in digital studies of literary style with resources for conducting research that is methodologically and theoretically sound, as well as situated within an active and innovative peer community.
+We propose to the Alliance of Digital Humanities Organizations (ADHO) the erection up of a SIG "Digital Literary Stylistics". There is a wide interest on the topic within the DH community, as for example documented by the number of papers dealing with the topic at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academics _and _society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, including such that have not yet established digital commons. This, as a tendency has hindered seamless communication and successful collaboration.
+The SIG is aimed at bridging this gap, providing anyone interested in digital studies of literary style with resources for conducting research that is methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) background, as well as to those who have only recently formed an interest in the digital study of style. As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. 
+
+[link to Admission Committee's latest Terms of Reference... copy/pasted from GO::DH: Working as a Special Interest Group under the ADHO Admissions Committee, GO::DH would focus primarily on engaging with digital humanities researchers and institutions in geographical areas not currently involved with ADHO: bringing people, projects, and institutions together and fostering engagement with and by ADHO and other members and institutions in our community (see Harle 2012 for a more general discussion of the need for this kind of engagement).
+This work fits in with little modification under the Admission Committee's latest Terms of Reference, particularly, 5 and 6:
+5. Outreach and Advice. To initiate as well as respond in discussions with associations whose
+interests overlap with or are complementary to those of ADHO, in order to explore the
+suitability and desirability of a formal relationship with ADHO, whether as a CO or AO.
+6. Support for new or emergent associations. To offer advice and support for groups who have 
+recently formed a digital humanities association or who are planning to do so. Where potential COs are concerned, the emphasis will be on geographical regions where no such organisation yet exists, or where there is not yet a CO within the ADHO family. While an important part of this work would involve discussions about "admissions" in a broad sense (i.e. working with institutions in the relevant regions that are interested in joining ADHO or working
+with it in some other capacity), the SIG would also work to foster more personal and institutional
+connections networks and communities including the Constituent Organisations and individual
+researchers and projects.]
 
 # Background 
 For centuries, the study of the "style" (largely understood as "manner of writing/speaking") of literary works has been a core activity of literary critics and philologists across different scholarly communities. As such, it is well documented in historical and contemporary scholarly contributions. What is more, a vast body of descriptions of literary style is evident in popular and journalistic discourse about literary texts as cultural artifacts. Style is both an important descriptive category for humanist scholars and a productive instance of meaning-making in culture.
@@ -18,7 +36,20 @@ Tapping into these traditions, the proposed SIG sheds a fresh look at style. Lit
 The time seems thus ripe to offer a space where the aesthetics- and hermeneutics-oriented approaches to style can interact with the computational ones, zooming in on a wide array of possible patterns of literary language use (and their potential functions in discourse and cognition).
 
 # Goals of the SIG
-The SIG has for an aim to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies", including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, amethodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
+The SIG has for an aim to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies", including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
+
+# Structure 
+- Define: important, interesting, difficult questions for our group
+- Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
+- Outline a set of best practices for our research
+- Provide an online home/hub for information about:
+ - Best practices
+ - Annotated bibliography and repository of seminal papers
+ - Events, including Challenges
+ - Research of interest
+ - Pedagogy
+ - Sharing corpora and code
+ - Grants and Jobs 
 
 ## Among the activities of the SIG in the short term will count the following:
  - Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
@@ -26,19 +57,7 @@ The SIG has for an aim to sponsor a new type of digital/computer-aided analysis 
  - Sponsor workshops, training events/schools, conference panels, other events
  - Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
-# Goals of the SIG
-- Define important, interesting, difficult questions for our group
-- Focus on our values and priorities (i.e., ‘what makes a digital literary scholar?’)
-- Outline a set of best practices for our research
-- Provide an online home/hub for information about:
- - Best practices
- - Events
- - Research of interest
- - Pedagogy
- - Sharing corpora and code
- - Grants and Jobs 
-
-# FROM THE WORKSHOP PROPSAL
+# FROM THE WORKSHOP PROPOSAL
 (A.)  The  technical  dimension.
 - Tools/methods  of  analysis  (computational stylistics,  corpus  stylistics,  literary  authorship  attribution,  NLP,  digital hermeneutics);
 - research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); 
