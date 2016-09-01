@@ -13,8 +13,9 @@ _Do wish to participate in the SIG?_
 * [Here is the protocol for ADHO Special Interest Groups](http://adho.org/administration/steering/protocol-adho-special-interest-groups-sigs)
 
 
-##Examples of other ADHO SIGs
+##Examples of other [ADHO SIGs](http://www.adho.org/sigs)
 
 * [Global Outlook SIG](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
-* [GeoHumanities SIG](http://geohumanities.org/docs/GeoHumanitiesSIG_4Aug13.pdf)
+* [GeoHumanities SIG](http://geohumanities.org)
+* [AudioVisual material in Digital Humanities SIG](https://avindhsig.wordpress.com/background/)
 
