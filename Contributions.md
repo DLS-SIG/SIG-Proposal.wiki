@@ -1,11 +1,11 @@
 Please enter here your contributions
 
-# Structure of proposal of [SIG Global Outlook :: Digital Humanities](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
-- Introduction
-- Show link to ADHO's goals (as explicitly as possible, e.g., Outreach and Advice, see below)
-- Structure
-- Resources
-- So far, the draft does not strictly follow this structure. It may very well be edited to do so!
+- FYI/reference: Structure of proposal of [SIG Global Outlook :: Digital Humanities](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
+ - Introduction
+ - Show link to ADHO's goals (as explicitly as possible, e.g., Outreach and Advice, see below)
+ - Structure
+ - Resources
+ - Comment by Berenike: So far, the draft does not strictly follow this structure. It may very well be edited to do so!
 
 # Keywords
 Stylistics, digital literary studies, authorship attribution, corpus linguistics, methods, 
