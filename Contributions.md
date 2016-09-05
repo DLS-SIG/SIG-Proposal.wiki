@@ -62,13 +62,17 @@ The SIG has for an aim to sponsor a new type of digital/computer-aided analysis 
 - Tools/methods  of  analysis  (computational stylistics,  corpus  stylistics,  literary  authorship  attribution,  NLP,  digital hermeneutics);
 - research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); 
 - corpus building and sharing;
+
 (B.)  The  empirical  dimension.  
+
 - Style  variation  across  factors  such  as  genre, author,  gender,  epoch  and  period; narrative  perspective and characterization; non­literary domains;  
 - potential aesthetic and other effects of style features
 - research  design  (“close”, “scalable”, and “distant reading”); 
 - epistemological status of data; 
 - representativeness issues. 
+
 (C.) The conceptual/theoretical dimension. ​
+
 - Technical terms and concepts in style studies;
 - typology of  style  indicators;  
 - theories of style  production  and  reception
