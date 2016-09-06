@@ -1,4 +1,6 @@
-Please enter here your contributions
+Please enter your contributions below. 
+- (Any changes made by you are automatically tracked, see "page history" button above). 
+- If you have any questions, or would like to contact us directly, please write to [Berenike](mailto:bherrma1@gwdg.de).
 
 - FYI/reference: Structure of proposal of [SIG Global Outlook :: Digital Humanities](http://www.adho.org/sites/adho.org/files/globaloutlookDigitalHumanities-revised.pdf)
  - Introduction
