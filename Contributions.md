@@ -13,7 +13,7 @@ epistemology, stylometry, commons, standards, digitization, communication, ...
 
 # Rationale
 We propose to the Alliance of Digital Humanities Organizations (ADHO) the erection up of a SIG "Digital Literary Stylistics". There is a wide interest on the topic within the DH community, as for example documented by the number of papers dealing with the topic at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academics _and _society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, including such that have not yet established digital commons. This, as a tendency has hindered seamless communication and successful collaboration.
-The SIG is aimed at bridging this gap, providing anyone interested in digital studies of literary style with resources for conducting research that is methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) background, as well as to those who have only recently formed an interest in the digital study of style. As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. 
+The SIG is aimed at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) background, as well as to those who have only recently formed an interest in the digital study of style. As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. 
 
 [link to Admission Committee's latest Terms of Reference... copy/pasted from GO::DH: Working as a Special Interest Group under the ADHO Admissions Committee, GO::DH would focus primarily on engaging with digital humanities researchers and institutions in geographical areas not currently involved with ADHO: bringing people, projects, and institutions together and fostering engagement with and by ADHO and other members and institutions in our community (see Harle 2012 for a more general discussion of the need for this kind of engagement).
 This work fits in with little modification under the Admission Committee's latest Terms of Reference, particularly, 5 and 6:
@@ -38,7 +38,7 @@ The time seems thus ripe to offer a space where the aesthetics- and hermeneutics
 # Goals of the SIG
 The SIG has for an aim to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies", including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
 
-# Structure 
+The main goals of the SIG will be: 
 - Define: important, interesting, difficult questions for our group
 - Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
 - Outline a set of best practices for our research
@@ -50,6 +50,10 @@ The SIG has for an aim to sponsor a new type of digital/computer-aided analysis 
  - Pedagogy
  - Sharing corpora and code
  - Grants and Jobs 
+
+# Structure
+A PROPOSAL (FF)
+The SIG will lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 ## Among the activities of the SIG in the short term will count the following:
  - Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
