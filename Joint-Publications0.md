@@ -1,6 +1,6 @@
 # One of the goals of the SIG-in-the-make is to foster joint publications on our common interest.
 
-### Reflecting the Krakow WS on 12 July (pre-conference workshop DH2016) we came up with the idea of basically two volumes:
+### Reflecting the Krakow WS on 12 July (pre-conference workshop DH2016) we came up with the idea of basically two volumes [please add your comments here: https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications]
 
 ## 1) Proceedings "Digital Literary Stylistics" Workshop July 12
 - relatively quick; 
