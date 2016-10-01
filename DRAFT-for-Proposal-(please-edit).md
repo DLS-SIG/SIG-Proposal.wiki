@@ -49,7 +49,6 @@ The main goals of the SIG will be:
  - Grants and Jobs 
 
 # Structure
-A PROPOSAL (FF)
 The SIG will be lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 ## Among the activities of the SIG in the short term will count the following:
