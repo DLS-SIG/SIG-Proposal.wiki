@@ -23,12 +23,14 @@ There is a wide interest on the topic within the DH community, as for example do
 
 The SIG is aimed at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is both methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) background, as well as to those who have only recently formed an interest in the digital study of style. As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. 
 
-[link to Admission Committee's latest Terms of Reference... copy/pasted from GO::DH: ]
+[link to Admission Committee's latest Terms of Reference... copy/pasted from GO::DH: 
 Working as a Special Interest Group under the ADHO Admissions Committee, GO::DH would focus primarily on engaging with digital humanities researchers and institutions in geographical areas not currently involved with ADHO: bringing people, projects, and institutions together and fostering engagement with and by ADHO and other members and institutions in our community (see Harle 2012 for a more general discussion of the need for this kind of engagement).
 This work fits in with little modification under the Admission Committee's latest Terms of Reference, particularly, 5 and 6:
+
 5. Outreach and Advice. To initiate as well as respond in discussions with associations whose
 interests overlap with or are complementary to those of ADHO, in order to explore the
 suitability and desirability of a formal relationship with ADHO, whether as a CO or AO.
+
 6. Support for new or emergent associations. To offer advice and support for groups who have 
 recently formed a digital humanities association or who are planning to do so. Where potential COs are concerned, the emphasis will be on geographical regions where no such organisation yet exists, or where there is not yet a CO within the ADHO family. While an important part of this work would involve discussions about "admissions" in a broad sense (i.e. working with institutions in the relevant regions that are interested in joining ADHO or working
 with it in some other capacity), the SIG would also work to foster more personal and institutional
@@ -62,7 +64,7 @@ The main goals of the SIG will be:
 
 # Structure
 A PROPOSAL (FF)
-The SIG will lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
+The SIG will be lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 ## Among the activities of the SIG in the short term will count the following:
  - Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
