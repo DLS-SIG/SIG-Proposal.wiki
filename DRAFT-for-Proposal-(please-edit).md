@@ -32,31 +32,42 @@ Tapping into these traditions, the proposed SIG sheds a fresh look at style. Lit
 
 The time seems thus ripe to offer a space where the aesthetics- and hermeneutics-oriented approaches to style can interact with the computational ones, zooming in on a wide array of possible patterns of literary language use (and their potential functions in discourse and cognition).
 
-# Goals of the SIG
+# Mission statement
+
+## Goals of the SIG
 The SIG has for an aim to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies", including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
 
 The main goals of the SIG will be: 
-- Define: important, interesting, difficult questions for our group
+- To define important, interesting, difficult questions for our group
 - Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
 - Outline a set of best practices for our research
 - Provide an online home/hub for information about:
- - Best practices
- - Annotated bibliography and repository of seminal papers
- - Events, including Challenges
- - Research of interest
- - Pedagogy
- - Sharing corpora and code
- - Grants and Jobs 
+    - Best practices
+    - Bibliographical information
+    - Repository of seminal papers
+    - Events, including Challenges
+    - Research of interest
+    - Pedagogy
+    - Sharing corpora and code
+    - Grants and Jobs 
+
+## Planned activities 
+
+Among the activities of the SIG in the short term will count the following:
+
+- Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
+- Create a technical/theoretical challenge or a shared task in order to foster best practices, methodological innovation and benchmarking 
+- Sponsor workshops, training events/schools, conference panels, other events
+- Curate a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items))
+- Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
 # Structure
 The SIG will be lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
-## Among the activities of the SIG in the short term will count the following:
- - Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
- - Create a technical/theoretical challenge 
- - Sponsor workshops, training events/schools, conference panels, other events
- - Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
+# List of members (as of April 2017)
 
+- tbc.
+- ...
 
 
 ## Selected bibliography
