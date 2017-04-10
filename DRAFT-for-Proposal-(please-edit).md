@@ -51,6 +51,8 @@ The main goals of the SIG will be:
     - Sharing corpora and code
     - Grants and Jobs 
 
+The SIG will take a strong stance on multilinguality, promoting and encouraging the cooperative creation of corpora for shared tasks in different languages.
+
 ## Planned activities 
 
 Among the activities of the SIG in the short term will count the following:
@@ -73,7 +75,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - tbc...
 
 
-## Selected bibliography
+## Selected bibliography  TO BE REMOVED? (we have the ZOTERO group)
 
 * Biber, Douglas. 2011. “Corpus Linguistics and the Study of Literature: Back to 
 the  Future?”  ​Scientific  Study  of  Literature  1  (1):  15–23. 
