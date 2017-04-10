@@ -62,12 +62,15 @@ Among the activities of the SIG in the short term will count the following:
 - Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
 # Structure
-The SIG will be lead by a steering committee, to be composed initially by the group issuing this proposal. New members of the steering committee should be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
+The SIG will be initially constituted of the members issuing this proposal (see next session). A steering steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
-# List of members (as of April 2017)
+# List of current members (as of April 2017)
 
-- tbc.
-- ...
+- Berenike Herrmann
+- Francesca Frontini
+- Fotis Jannidis
+- Christof Schöch
+- tbc...
 
 
 ## Selected bibliography
