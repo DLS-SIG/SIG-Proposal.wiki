@@ -21,7 +21,7 @@ There is a considerable tradition of the study of textual style by computational
 
 One of the oldest branches of computational humanistic studies, Digital Literary Stylistics is now an area of expanding inquiry and it offers a way to bring together exciting and diverse work in computational stylistics, authorship attribution, corpus stylistics, NLP, and digital hermeneutics. 
 
-In view of the growing interest for digital methods in the study of style, we propose to the Alliance of Digital Humanities Organizations (ADHO) the erection of a SIG on "Digital Literary Stylistics", in order to bring together researchers from different perspectives, and create a space for discussion on theoretical, methodological and technical issues, for sharing resources and organisation events and initiatives. 
+In view of the growing interest for digital methods in the study of style, we propose to the Alliance of Digital Humanities Organizations (ADHO) to set up a SIG on "Digital Literary Stylistics", in order to bring together researchers from different perspectives, and create a space for discussion on theoretical, methodological and technical issues, for sharing resources and organisation events and initiatives. 
 
 Tapping into these traditions, the proposed SIG will shed a fresh look at style. Literary style, as a pivotal cultural phenomenon, is a key descriptive category of academic study that now may be analyzed using arithmetic and algorithmic methods. This is not least due to the fact that large archives of digitized literary texts  have become  freely  accessible  and  digital  tools  of  text analysis are increasingly powerful, yet easy to handle. 
 
@@ -62,13 +62,13 @@ Among the activities of the SIG in the short term will count the following:
 - Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
 - Create a technical/theoretical challenge or a shared task in order to foster best practices, methodological innovation and benchmarking 
 - Sponsor workshops, training events/schools, conference panels, other events
-- Curate a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items))
+- Curate a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items)) and [background information here](https://dragonfly.hypotheses.org/1093)
 - Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
 Moreover, the SIG will be a link between ADHO and other activities, notably the newly constituted Federation of Stylometry Labs ADD LINKS AND OTHER INFO.
 
 # Structure
-The SIG will be initially constituted of the members issuing this proposal (see next session). A steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
+The SIG will be initially constituted of the members issuing this proposal (see next section). A steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 # List of current members (as of April 2017)
 
