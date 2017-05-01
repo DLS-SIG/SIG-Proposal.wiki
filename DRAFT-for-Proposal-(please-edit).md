@@ -65,6 +65,8 @@ Among the activities of the SIG in the short term will count the following:
 - Curate a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items))
 - Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
+Moreover, the SIG will be a link between ADHO and other activities, notably the newly constituted Federation of Stylometry Labs ADD LINKS AND OTHER INFO.
+
 # Structure
 The SIG will be initially constituted of the members issuing this proposal (see next session). A steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
@@ -77,8 +79,8 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - tbc...
 
 
-#Resources
-
+# Resources
+Say if we require resources from ADHO, or if we can 
 
 ----
 OLD BIB
