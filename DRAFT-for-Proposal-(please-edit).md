@@ -76,6 +76,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Francesca Frontini
 - Fotis Jannidis
 - Christof Schöch
+- Jean-Gabriel Ganascia
 - tbc...
 
 
