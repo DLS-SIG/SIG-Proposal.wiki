@@ -21,23 +21,23 @@ There is a considerable tradition of the study of textual style by computational
 
 One of the oldest branches of computational humanistic studies, Digital Literary Stylistics is now an area of expanding inquiry and it offers a way to bring together exciting and diverse work in computational stylistics, authorship attribution, corpus stylistics, NLP, and digital hermeneutics. 
 
-In view of the growing interest for digital methods in the study of style, we propose to the Alliance of Digital Humanities Organizations (ADHO) to set up a SIG on "Digital Literary Stylistics", in order to bring together researchers from different perspectives, and create a space for discussion on theoretical, methodological and technical issues, for sharing resources and organisation events and initiatives. 
+In view of the growing interest for digital methods in the study of style, we propose to the Alliance of Digital Humanities Organizations (ADHO) to set up a SIG on "Digital Literary Stylistics", in order to bring together researchers from different perspectives in order to discuss theoretical, methodological and technical issues; share resources; and organize events and initiatives. 
 
-Tapping into these traditions, the proposed SIG will shed a fresh look at style. Literary style, as a pivotal cultural phenomenon, is a key descriptive category of academic study that now may be analyzed using arithmetic and algorithmic methods. This is not least due to the fact that large archives of digitized literary texts  have become  freely  accessible  and  digital  tools  of  text analysis are increasingly powerful, yet easy to handle. 
+Tapping into these traditions, the proposed SIG will shed a fresh look at style. Literary style, as a pivotal cultural phenomenon, is a key descriptive category of academic study that now may be analyzed using arithmetic and algorithmic methods. This is not least due to the fact that large archives of digitized literary texts have become freely accessible  and  digital  tools  for text analysis are increasingly powerful, yet easy to handle. 
 
 The time seems thus ripe to offer a space where the aesthetics- and hermeneutics-oriented approaches to style can interact with the computational ones, zooming in on a wide array of possible patterns of literary language use (and their potential functions in discourse and cognition).
 
 # Why a Digital Literary Studies SIG at ADHO
 
-The wide interest in the topic within the DH community is well documented by the number of related papers at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academia and society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, including such that have not yet established digital commons. This, as a tendency has hindered seamless communication and successful collaboration.
+The wide interest in the topic within the DH community is well documented by the number of related papers at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academia and society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, including some that have not yet established digital commons. These factors have hindered seamless communication and successful collaboration.
 
-The newly created "Digital Literary Studies" SIG will aim at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is both methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) background, as well as to those who have only recently formed an interest in the digital study of style. 
+The newly created "Digital Literary Studies" SIG will aim at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is both methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) backgrounds, as well as to those who have only recently formed an interest in the digital study of style. 
 
 As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. Together, we will develop research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); build and share corpora, and develop a shared conceptual and technical vocabulary to ensure that scholars taking distinct disciplinary approaches to style can grow from and build on one another’s work.
 
 
 # Goals of the SIG
-The SIG has for an aim to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies", including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
+The SIG aims to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies," including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
 
 The main goals of the SIG will be: 
 - To define important, interesting, difficult questions for our group
@@ -57,13 +57,13 @@ The SIG will take a strong stance on multilinguality, promoting and encouraging 
 
 # Planned activities 
 
-Among the activities of the SIG in the short term will count the following:
+The planned activities of the SIG in the short term include:
 
-- Curate workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
-- Create a technical/theoretical challenge or a shared task in order to foster best practices, methodological innovation and benchmarking 
-- Sponsor workshops, training events/schools, conference panels, other events
-- Curate a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items)) and [background information here](https://dragonfly.hypotheses.org/1093)
-- Keep members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
+- Curating workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
+- Creating a technical/theoretical challenge or a shared task in order to foster best practices, methodological innovation and benchmarking 
+- Sponsoring workshops, training events/schools, conference panels, other events
+- Curating a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items)) and [background information here](https://dragonfly.hypotheses.org/1093)
+- Keeping members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
 
 Moreover, the SIG will be a link between ADHO and other activities, notably the newly constituted Federation of Stylometry Labs ADD LINKS AND OTHER INFO.
 
@@ -77,6 +77,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Fotis Jannidis
 - Christof Schöch
 - Jean-Gabriel Ganascia
+- Natalie M. Houston
 - tbc...
 
 
