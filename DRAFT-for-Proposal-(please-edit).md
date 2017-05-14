@@ -80,6 +80,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Christof Schöch
 - Jean-Gabriel Ganascia
 - Natalie M. Houston
+- Sarah Danielle Allison
 - tbc...
 
 
