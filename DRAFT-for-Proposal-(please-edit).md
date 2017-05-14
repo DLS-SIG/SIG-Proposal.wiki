@@ -10,6 +10,8 @@
  - Resources
  - Comment by Berenike: So far, the draft does not strictly follow this structure. It may very well be edited to do so!
 
+- circulation of the proposal - lists: humanist, computational-stylistics, http://adho.org/new 
+
 # Keywords
 Stylistics, digital literary studies, authorship attribution, corpus linguistics, methods, 
 epistemology, stylometry, commons, standards, digitization, communication, ...
