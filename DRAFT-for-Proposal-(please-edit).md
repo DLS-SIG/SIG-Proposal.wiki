@@ -29,11 +29,11 @@ Tapping into these traditions, the proposed SIG will shed a fresh look at style.
 
 The time seems thus ripe to offer a space where the aesthetics- and hermeneutics-oriented approaches to style can interact with the computational ones, zooming in on a wide array of possible patterns of literary language use (and their potential functions in discourse and cognition).
 
-# Why a Digital Literary Studies SIG at ADHO
+# Why a Digital Literary Stylistics SIG at ADHO
 
 The wide interest in the topic within the DH community is well documented by the number of related papers at ADHO conferences. However, despite the evident importance of literary "style" analysis (within academia and society) and its new potential brought by vast digital data and statistical power, there is a lack of theoretical background (e.g., definition of "style", "author", "genre" etc.) and methodological standards. Also, people interested in style and using digital methods often come from slightly different traditions, including some that have not yet established digital commons. These factors have hindered seamless communication and successful collaboration.
 
-The newly created "Digital Literary Studies" SIG will aim at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is both methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) backgrounds, as well as to those who have only recently formed an interest in the digital study of style. 
+The newly created "Digital Literary Stylistics" SIG will aim at bridging this gap, providing anyone interested in digital studies of literary style with a hub for conducting research that is both methodologically and theoretically sound. It also caters to research situated within an active and innovative peer community. This applies to scholars from "technical" (computational) backgrounds, as well as to those who have only recently formed an interest in the digital study of style. 
 
 As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. Together, we will develop research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); build and share corpora, and develop a shared conceptual and technical vocabulary to ensure that scholars taking distinct disciplinary approaches to style can grow from and build on one another’s work.
 
