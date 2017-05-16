@@ -86,7 +86,11 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 
 
 # Resources
-Say if we require resources from ADHO, or if we can 
+The SIG will be mostly self-sufficient, but may seek the support of the ADHO Infrastructure Committee, notably for: 
+- hosting a private wiki which will be used for coordinating work (as opposite to the  public-facing website);
+- setting up an official mailing list.
+
+
 
 ----
 OLD BIB
