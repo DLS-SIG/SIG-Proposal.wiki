@@ -73,20 +73,25 @@ Moreover, the SIG will be a link between ADHO and other activities, notably the 
 The SIG will be initially constituted of the members issuing this proposal (see next section). A steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 # Spokesperson
-Berenike Herrmann - jb.herrmann@phil.uni-goettingen.de
+- Berenike Herrmann - jb.herrmann@phil.uni-goettingen.de
+
+# Initial Steering Committee
+- Francesca Frontini
+- Berenike Herrmann
+- Jan Rybicki
+- Natalie M. Houston
+- Christof Schöch
 
 # List of current members (as of May 2017)
-
-- Berenike Herrmann
-- Francesca Frontini
-- Fotis Jannidis
-- Christof Schöch
-- Jean-Gabriel Ganascia
-- Natalie M. Houston
-- Sarah Danielle Allison
-- Jan Rybicki
 - Mark Andrew Algee-Hewitt
-- tbc...
+- Sarah Danielle Allison
+- Francesca Frontini
+- Jean-Gabriel Ganascia
+- Berenike Herrmann
+- Natalie M. Houston
+- Fotis Jannidis
+- Jan Rybicki
+- Christof Schöch
 
 
 # Resources
