@@ -45,6 +45,7 @@ The main goals of the SIG will be:
 - To define important, interesting, difficult questions for our group
 - Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
 - Outline a set of best practices for our research
+- Actively liaise with other, relevant initiatives
 - Provide an online home/hub for information about:
     - Best practices
     - Bibliographical information
