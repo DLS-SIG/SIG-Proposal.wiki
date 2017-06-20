@@ -83,7 +83,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Natalie M. Houston
 - Christof Schöch
 
-# List of current members (as of May 2017)
+# List of current members (as of June 2017)
 - Mark Andrew Algee-Hewitt
 - Sarah Danielle Allison
 - Francesca Frontini
@@ -93,6 +93,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Fotis Jannidis
 - Jan Rybicki
 - Christof Schöch
+- Karina van Dalen-Oskam
 
 
 # Resources
