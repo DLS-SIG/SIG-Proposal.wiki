@@ -17,9 +17,9 @@ Stylistics, digital literary studies, authorship attribution, corpus ling
 epistemology, stylometry, commons, standards, digitization, communication, ...
 
 # Introduction
-For centuries, the study of the style of literary works has been a core activity of literary critics and philologists across different scholarly communities. The study of style --simply understood as "manner of writing/speaking"--is both an important descriptive category for humanist scholars and a productive instance of meaning-making in culture.  
+For centuries, the study of the style of literary works has been a core activity of literary critics and philologists across different scholarly communities. The study of style -- simply understood as "manner of writing/speaking" -- is both an important descriptive category for humanist scholars and a productive instance of meaning-making in culture.  
 
-There is a considerable tradition of the study of textual style by computational means, ­especially if we consider  "computational"  in its etymological sense of counting, not necessarily aided by a machine. In particular, forensic linguistics and other fields have long established means for measuring textual patterns in order to answer classification questions. Despite this historical rooting of "computational stylistics", such approaches have recently been able to leave the sphere of forensics to become an instrument of legitimate literary analysis of style. 
+There is a considerable tradition of the study of textual style by computational means, ­especially if we consider "computational" in its etymological sense of counting, not necessarily aided by a machine. In particular, forensic linguistics and other fields have long established means for measuring textual patterns in order to answer classification questions. Despite this historical rooting of "computational stylistics", such approaches have recently been able to leave the sphere of forensics to become an instrument of legitimate literary analysis of style. 
 
 One of the oldest branches of computational humanistic studies, Digital Literary Stylistics is now an area of expanding inquiry and it offers a way to bring together exciting and diverse work in computational stylistics, authorship attribution, corpus stylistics, NLP, and digital hermeneutics. 
 
@@ -37,11 +37,11 @@ The newly created "Digital Literary Stylistics" SIG will aim at bridging this ga
 
 As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. Together, we will develop research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); build and share corpora, and develop a shared conceptual and technical vocabulary to ensure that scholars taking distinct disciplinary approaches to style can grow from and build on one another’s work.
 
-
 # Goals of the SIG
 The SIG aims to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies," including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
 
 The main goals of the SIG will be: 
+
 - To define important, interesting, difficult questions for our group
 - Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
 - Outline a set of best practices for our research
@@ -61,12 +61,11 @@ The SIG will take a strong stance on multilinguality, promoting and encouraging 
 # Planned activities 
 
 The planned activities of the SIG in the short term include:
-
 - Curating workshop proceedings and a special issue on digital literary stylistics ([see here](https://github.com/DLS-SIG/SIG-Proposal/wiki/Joint-Publications!))
 - Creating a technical/theoretical challenge or a shared task in order to foster best practices, methodological innovation and benchmarking 
 - Sponsoring workshops, training events/schools, conference panels, other events
 - Curating a Stylometry Bibliography, including a list of recommended readings (on Zotero; [see beta version here](https://www.zotero.org/groups/stylometry_bibliography/items)) and [background information here](https://dragonfly.hypotheses.org/1093)
-- Keeping members in contact with one another and up to date about events and information of interest, i.e. via a mailing list
+- Keeping members in contact with one another and up to date about events and information of interest, e.g. via a mailing list
 
 Moreover, the SIG will be a link between ADHO and other activities, notably the newly constituted Federation of Stylometry Labs (http://fosl.ijp.pan.pl/), whose aims are in line with those of this proposal.
 
@@ -76,7 +75,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 # Spokesperson
 - Berenike Herrmann - jb.herrmann@phil.uni-goettingen.de
 
-# Initial Steering Committee
+# Initial Steering Committee (in office for one year)
 - Francesca Frontini
 - Berenike Herrmann
 - Jan Rybicki
@@ -95,9 +94,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Christof Schöch
 - Karina van Dalen-Oskam
 
-
 # Resources
 The SIG will be mostly self-sufficient, but may seek the support of the ADHO Infrastructure Committee, notably for: 
-- hosting a private wiki which will be used for coordinating work (as opposite to the  public-facing website);
+- hosting a private wiki which will be used for coordinating work (as opposed to a public-facing website);
 - setting up an official mailing list.
- 
