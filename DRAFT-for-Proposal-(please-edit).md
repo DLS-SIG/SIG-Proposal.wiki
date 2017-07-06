@@ -82,14 +82,24 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Natalie M. Houston
 - Christof Schöch
 
-# List of current members (as of June 2017)
+# Initial members
 - Mark Andrew Algee-Hewitt
 - Sarah Danielle Allison
+- Francesca Benatti
+- Carmen Brando
+- Maciej Eder
+- Paul J. Fields
 - Francesca Frontini
 - Jean-Gabriel Ganascia
 - Berenike Herrmann
+- David L. Hoover
 - Natalie M. Houston
 - Fotis Jannidis
+- Matthew Jockers
+- Anouk Lang
+- John Nerbonne
+- Andrew Piper
+- Simone Rebora
 - Jan Rybicki
 - Christof Schöch
 - Karina van Dalen-Oskam
