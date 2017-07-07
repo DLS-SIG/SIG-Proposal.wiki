@@ -100,6 +100,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - John Nerbonne
 - Andrew Piper
 - Simone Rebora
+- Jonathan Reeve
 - Jan Rybicki
 - Christof Schöch
 - Karina van Dalen-Oskam
