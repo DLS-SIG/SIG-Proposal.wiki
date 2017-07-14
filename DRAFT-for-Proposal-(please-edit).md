@@ -77,7 +77,7 @@ Moreover, the SIG will be a link between ADHO and other activities, notably the 
 The SIG will be initially constituted of the members issuing this proposal (see next section). A steering committee will be instituted to manage the SIG, and will be voted by majority. The steering committee will decide on any initiative that should either be carried out by the SIG or have the SIG endorsement. To coordinate activities, two chairs will be appointed each year choosing among the members of the steering committee.
 
 # Spokesperson
-- Berenike Herrmann - jb.herrmann@phil.uni-goettingen.de
+- J. Berenike Herrmann - jb.herrmann@phil.uni-goettingen.de
 
 # Initial Steering Committee (in office for one year)
 - Francesca Frontini
