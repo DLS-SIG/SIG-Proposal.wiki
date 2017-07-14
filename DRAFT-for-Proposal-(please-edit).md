@@ -81,7 +81,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 
 # Initial Steering Committee (in office for one year)
 - Francesca Frontini
-- Berenike Herrmann
+- J. Berenike Herrmann
 - Jan Rybicki
 - Natalie M. Houston
 - Christof Schöch
@@ -99,7 +99,8 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Paul J. Fields
 - Francesca Frontini
 - Jean-Gabriel Ganascia
-- Berenike Herrmann
+- Evelyn Gius
+- J. Berenike Herrmann
 - David L. Hoover
 - Natalie M. Houston
 - Fotis Jannidis
