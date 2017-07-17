@@ -31,10 +31,10 @@ The newly created "Digital Literary Stylistics" SIG will aim at bridging this ga
 
 As such, the SIG sees itself providing a core "DH" service - enabling cutting-edge research at the interface of hermeneutic and "computational" communities. Together, we will develop research infrastructures (text analysis pipelines; community hubs such as GitHub; Zotero etc.); build and share corpora, and develop a shared conceptual and technical vocabulary to ensure that scholars taking distinct disciplinary approaches to style can grow from and build on one another’s work.
 
-## Goals of the SIG
+## Goals of the SIG-DLS
 The SIG aims to sponsor a new type of digital/computer-aided analysis of literary style. To do so, it facilitates inter- and transdisciplinary interaction between different fields of "style studies," including computational stylistics, authorship attribution, corpus stylistics, and digital hermeneutics. _Thereby it fosters novel empirical findings, methodological and epistemological innovation, as well as advocacy and networking. It is interdisciplinary by nature._ 
 
-The main goals of the SIG will be: 
+The main goals of the SIG-DLS will be: 
 
 - To define important, interesting, difficult questions for our group
 - Discussion of values and priorities (i.e., ‘what makes a digital literary scholar?’)
