@@ -97,6 +97,7 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - Maciej Eder
 - Stefan Evert
 - Paul J. Fields
+- Greta Franzini
 - Francesca Frontini
 - Jean-Gabriel Ganascia
 - Evelyn Gius
