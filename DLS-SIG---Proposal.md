@@ -70,11 +70,11 @@ The SIG will be initially constituted of the members issuing this proposal (see 
 - J. Berenike Herrmann - berenike.herrmann@unibas.ch
 
 ## Initial Steering Committee (in office for one year)
-- Francesca Frontini
-- J. Berenike Herrmann
-- Jan Rybicki
-- Natalie M. Houston
-- Christof Schöch
+- Francesca Frontini - Laboratoire Praxiling - Université Paul-Valéry Montpellier 3
+- J. Berenike Herrmann - Digital Humanities Lab - Basel University
+- Natalie M. Houston - University of Massachusetts Lowell
+- Jan Rybicki - Jagiellonian University,  Kraków
+- Christof Schöch - University of Würzburg
 
 ## Initial members
 - Mark Andrew Algee-Hewitt
